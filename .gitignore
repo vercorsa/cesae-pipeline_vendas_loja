@@ -1,0 +1,11 @@
+# Cache do Python (gerado automaticamente, não vai para o GitHub)
+__pycache__/
+
+# Ambiente virtual
+.venv/
+
+# Dados: não publicar CSVs nem resultados, só manter a estrutura das pastas
+dados/entrada/*
+dados/saida/*
+dados/controlo/*
+!dados/**/.gitkeep
